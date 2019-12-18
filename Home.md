@@ -1,4 +1,5 @@
 # CS 425 Group Final Project
+Ryan Rose, Kevin Huynh, Dylan Cianfrone
 
 ### <u>Game Title</u>:
 It's Ya Boid
@@ -9,3 +10,4 @@ The player directs a flock of bees that grows based on collected pollen.  Using 
 
 #### Gameplay video:
 https://youtu.be/xzcEWYgxW6s
+
